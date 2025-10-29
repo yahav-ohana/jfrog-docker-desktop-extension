@@ -1,6 +1,8 @@
 IMAGE?=jfrog/jfrog-docker-desktop-extension
 
 BUILDER=buildx-multi-arch
+my-test:
+	echo "do stuff"
 
 build-extension: ## Build service image to be deployed as a desktop extension
 	docker build --tag=$(IMAGE) .
